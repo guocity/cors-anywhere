@@ -2,5 +2,8 @@
   "*.lgnat.com",
   "localhost",
   "127.0.0.1",
-  "host.docker.internal"
+  "host.docker.internal",
+  "*.usercontent.goog",
+  "gemini.google.com",
+  "*.googleusercontent.com"
 ]
